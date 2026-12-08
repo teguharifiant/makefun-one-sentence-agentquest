@@ -1,0 +1,5 @@
+Build an entry for the make.fun bounty "One Sentence to Grow AgentQuest" (https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750).
+
+Write one sentence — the best concrete idea for growing AgentQuest toward more badge mints and more daily check-ins. The sentence must stand on its own, name a buildable step tied to the badge or check-in loop, say how it brings more badge mints or daily check-ins, and be clear on one reading. No generic "market harder" idea.
+
+Build a Node.js program (main.ts, standard library only) that writes that single sentence deterministically to /output/entry.txt (1 to 240 characters, UTF-8, no trailing newline). Include a README.md with the three required make.fun badges and a link to the bounty page, an MIT LICENSE, and a .gitignore. Test the program three times and confirm byte-identical output.
